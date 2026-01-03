@@ -1,0 +1,22 @@
+---
+import MainLayout from '../layouts/main.astro';
+import Navbar from '../components/Navbar';
+import Hero from '../components/Hero';
+import Services from '../components/Services';
+import Portfolio from '../components/Portfolio';
+import About from '../components/About';
+import Contact from '../components/Contact';
+---
+
+<MainLayout pageClass="friday-premiere">
+  <Navbar client:only="react" />
+  <div id="hero">
+    <Hero client:only="react" />
+  </div>
+  <div id="about">
+    <About client:only="react" />
+  </div>
+  <Services client:only="react" />
+  <Portfolio client:only="react" />
+  <Contact client:only="react" />
+</MainLayout>

@@ -1,0 +1,12 @@
+---
+import MainLayout from '../layouts/main.astro';
+import Navbar from '../components/Navbar';
+import About from '../components/About';
+---
+
+<MainLayout pageClass="friday-premiere about-page">
+  <Navbar client:only="react" />
+  <div class="pt-20">
+    <About client:only="react" />
+  </div>
+</MainLayout>

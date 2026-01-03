@@ -1,0 +1,12 @@
+---
+import MainLayout from '../layouts/main.astro';
+import Navbar from '../components/Navbar';
+import BhaggmatiSection from '../components/BhaggmatiSection';
+---
+
+<MainLayout pageClass="friday-premiere movies-page">
+  <Navbar client:only="react" />
+  <div class="pt-20">
+    <BhaggmatiSection client:only="react" />
+  </div>
+</MainLayout>
