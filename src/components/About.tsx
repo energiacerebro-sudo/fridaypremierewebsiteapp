@@ -164,8 +164,8 @@ export default function About() {
     }
   ];
 
-  // Video Gallery 1 - After Founder Section (6 videos)
-  const videoGallery1 = [
+  // Video Gallery - Featured Work & Highlights
+  const videoGallery = [
     {
       id: 'video1-1',
       url: 'https://www.youtube.com/watch?v=o4ohmC_CoDY',
@@ -195,54 +195,6 @@ export default function About() {
       id: 'video1-6',
       url: 'https://www.youtube.com/watch?v=q1SXOYHn4go',
       title: 'Strategic Thinking Film And Defence On RTT Podcast with Ashok Kaul'
-    }
-  ];
-
-  // Video Gallery 2 - After Creative Journey (4 videos)
-  const videoGallery2 = [
-    {
-      id: 'video2-1',
-      url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-      title: 'Video Title 1 - Replace with actual video'
-    },
-    {
-      id: 'video2-2',
-      url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-      title: 'Video Title 2 - Replace with actual video'
-    },
-    {
-      id: 'video2-3',
-      url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-      title: 'Video Title 3 - Replace with actual video'
-    },
-    {
-      id: 'video2-4',
-      url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-      title: 'Video Title 4 - Replace with actual video'
-    }
-  ];
-
-  // Video Gallery 3 - After Philosophy (4 videos)
-  const videoGallery3 = [
-    {
-      id: 'video3-1',
-      url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-      title: 'Video Title 1 - Replace with actual video'
-    },
-    {
-      id: 'video3-2',
-      url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-      title: 'Video Title 2 - Replace with actual video'
-    },
-    {
-      id: 'video3-3',
-      url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-      title: 'Video Title 3 - Replace with actual video'
-    },
-    {
-      id: 'video3-4',
-      url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-      title: 'Video Title 4 - Replace with actual video'
     }
   ];
 
@@ -413,9 +365,9 @@ export default function About() {
         </div>
       </section>
 
-      {/* Video Gallery 1 */}
+      {/* Video Gallery */}
       <VideoGallery 
-        videos={videoGallery1} 
+        videos={videoGallery} 
         title="Featured Work & Highlights"
         subtitle="Explore our cinematic journey through these featured videos"
       />
@@ -527,13 +479,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
-      {/* Video Gallery 2 */}
-      <VideoGallery 
-        videos={videoGallery2} 
-        title="Behind the Scenes"
-        subtitle="Discover the artistry and craftsmanship behind our productions"
-      />
 
       {/* Awards & Recognition */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
@@ -717,13 +662,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
-      {/* Video Gallery 3 */}
-      <VideoGallery 
-        videos={videoGallery3} 
-        title="Philosophy in Action"
-        subtitle="See how our values translate into compelling visual storytelling"
-      />
 
       {/* Our Impact & Engagement */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 text-white relative overflow-hidden">
