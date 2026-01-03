@@ -45,3 +45,4 @@ Thumbs.db
 # Backup files (optional - remove this line if you want to track backups in Git)
 backup_*/
 backup_*.zip
+lost+found/
